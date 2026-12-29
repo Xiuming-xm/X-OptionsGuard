@@ -1,0 +1,37 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All-Rights-Reserved"
+issueTrackerURL = "https://x-series.invalid/issues"
+
+[[mods]]
+modId = "xoptionsguard"
+version = "${version}"
+displayName = "X-OptionsGuard"
+authors = "Xiuming_xm"
+description = '''
+强制锁定 options.txt：启动时自动恢复被破坏的资源包列表、按键绑定与亮度行；每次存档写入前把锁定的资源包推回列表，写入后校验并保留一份已知良好的基线副本（options.txt.oguard）。
+'''
+
+[[mixins]]
+config = "xoptionsguard.mixins.json"
+
+[[dependencies.xoptionsguard]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.11,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.xoptionsguard]]
+modId = "minecraft"
+type = "required"
+versionRange = "[0.21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.xoptionsguard]]
+modId = "xcore"
+type = "required"
+versionRange = "[0.21.1,)"
+ordering = "NONE"
+side = "CLIENT"

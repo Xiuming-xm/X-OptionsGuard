@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "xoptionsguard",
+  "version": "${version}",
+  "name": "X-OptionsGuard",
+  "description": "强制锁定 options.txt：启动时自动恢复被破坏的资源包列表、按键绑定与亮度行；每次存档写入前把锁定的资源包推回列表，写入后校验并保留一份已知良好的基线副本（options.txt.oguard）。",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.xiuming.xoptionsguard.fabric.OptionsGuardFabric"
+    ],
+    "modmenu": [
+      "com.xiuming.xoptionsguard.fabric.OptionsGuardModMenu"
+    ]
+  },
+  "mixins": [
+    "xoptionsguard.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.11 <1.21.12",
+    "fabric-api": "*",
+    "xcore": ">=0.21.1"
+  },
+  "suggests": {
+    "modmenu": ">=17.0.0"
+  }
+}
